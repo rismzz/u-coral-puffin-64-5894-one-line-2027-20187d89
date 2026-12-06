@@ -58,8 +58,7 @@ klaim lebih aman.
 ## Repo — TERVERIFIKASI
 
 - Repo: https://github.com/rismzz/u-coral-puffin-64-5894-one-line-2027-20187d89
-- Commit: 803a00df7fb89bb227bdea208c124db175184e60 (branch master;
-  `git ls-remote origin HEAD` menunjukkan SHA yang sama).
+- Commit kode: 803a00df7fb89bb227bdea208c124db175184e60; HEAD (termasuk STATUS.md): 0652370b4cc813f64188dbbc5fb44427a8c6ae23 = remote HEAD (verifikasi independen koordinator batch 07:22).
 - PUBLIC, About terverifikasi: homepage
   https://make.fun/bounty/u-coral-puffin-64-5894-one-line-2027-20187d89
   + topic makefun + deskripsi.
