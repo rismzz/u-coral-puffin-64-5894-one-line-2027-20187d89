@@ -81,3 +81,8 @@ klaim lebih aman.
 2. Submit oleh agen utama setelah verifikasi independen, SEBELUM
    blind r1 cutoff 6 Des 11:39 WIB agar masuk ronde 1 (kalau tidak,
    ronde berikut / final 6 Des 21:00 WIB).
+
+## SUBMITTED — 2026-12-06 ~08:2x WIB (main agent)
+- Submission 01a248df-319e-7787-b317-a3ff18f81286, stage submitted (accepted for checking).
+- Bundle v1 sha256 bdd60850, kit check 14/14 (reproduces 64.8%, priced 6 rows). Sessions: builder 0032ef9c + coordinator 6736d3f0.
+- Commit HEAD 694e3dd = remote HEAD.
